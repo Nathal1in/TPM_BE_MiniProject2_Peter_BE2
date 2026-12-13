@@ -7,7 +7,7 @@ Campus Lost & Found System using Express, MySQL and Prisma 6. Original Week 1 in
 3. Copy `.env.example` to `.env` and edit the database username/password. For XAMPP root without a password use `mysql://root:@localhost:3306/campusfind`. URL-encode special characters in passwords.
 4. Run `npx prisma migrate dev --name init` (generates migration and Prisma Client).
 5. Run `npm run seed`.
-6. Run `npm start`, then open http://localhost:3000. Do not use Live Server for this frontend.
+6. Run `npm start`, then open http://localhost:3000
 
 ## API testing
 Import `postman_collection.json` into Postman. With the server running, run the collection in order using Collection Runner. It creates temporary test records and removes them. Check all assertions and then test the website by adding, editing, deleting and refreshing items. The collection has not been executed against a live database by the authoring environment.
